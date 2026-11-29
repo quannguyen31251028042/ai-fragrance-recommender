@@ -18,7 +18,7 @@ st.caption("Interactive Demo for Fragrance Note Compatibility Prediction, NPMI S
 # ==========================================
 @st.cache_data
 def load_paper_results():
-    candidate_dirs = ["paper_results", os.path.join("..", "paper_results")]
+    candidate_dirs = ["paper_results", "."]
     results_dir = next((d for d in candidate_dirs if os.path.isdir(d)), None)
     if not results_dir:
         return None, {}, []
