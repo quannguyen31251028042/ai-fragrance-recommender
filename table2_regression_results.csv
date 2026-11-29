@@ -1,0 +1,5 @@
+Model,RMSE,MAE,R2,Spearman_rho,Pearson_r
+Ridge Regression,0.1537,0.1184,0.4928,0.6352,0.7042
+Random Forest Regressor,0.1462,0.0987,0.5405,0.6131,0.7363
+HistGradientBoosting Regressor,0.1453,0.1011,0.5466,0.6325,0.7417
+MLP Regressor,0.1478,0.0957,0.5308,0.6261,0.735
